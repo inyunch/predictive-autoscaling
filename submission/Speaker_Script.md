@@ -1,6 +1,6 @@
 # Speaker script: Predictive Autoscaling with Classical Optimization
 
-CMSE 831 final presentation. 7 slides, about **7 minutes** (the video limit is 8 minutes).
+CMSE 831 final presentation. 7 slides, about **6 minutes** (the video limit is 8 minutes).
 The same text is in each slide's speaker notes (`CMSE831_FinalProject_Slides.pptx`).
 
 Recording tips: keep the slide on screen while you talk about its figure;
@@ -39,7 +39,7 @@ One thing to notice: the loss is convex, which is great, but it's not L-smooth. 
 On the right you can see how it does. For the periodic app, the forecast is within about 2 to 5 percent. For the bursty app, the spikes just can't be predicted.
 <!-- /script -->
 
-## Slide 4: RQ1, optimizers (≈ 1:05)
+## Slide 4: RQ1, optimizers (≈ 0:50)
 
 <!-- script -->
 OK, question one: which optimizer fits the model fastest? I wrote seven of them myself, from simple gradient descent up to Newton's method.
@@ -49,7 +49,7 @@ Newton wins easily. It finishes in under 10 steps, in about a millisecond. That'
 One surprise: the textbook step size for gradient descent actually blew up on two apps. The reason is that the problem gets steeper as you get closer to the answer, so a step that looked safe at the start becomes too big. Methods that pick their step size automatically never had this problem.
 <!-- /script -->
 
-## Slide 5: RQ2, budgeted allocation with KKT (≈ 1:05)
+## Slide 5: RQ2, budgeted allocation with KKT (≈ 0:45)
 
 <!-- script -->
 Question two: if I have a fixed budget, how should I spread servers across the day?
@@ -59,7 +59,7 @@ The math, using the KKT conditions, gives a really simple answer: give every tim
 In the plot, the green line follows the daily demand. The flat orange line costs the same, but it runs out of capacity 20 to 70 times more.
 <!-- /script -->
 
-## Slide 6: RQ3, predictive vs reactive (≈ 1:15)
+## Slide 6: RQ3, predictive vs reactive (≈ 0:45)
 
 <!-- script -->
 Question three: does predictive actually beat reactive on real traffic? I replayed the last four days and compared cost against requests missed. Lower left is better.

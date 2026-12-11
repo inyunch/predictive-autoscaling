@@ -5,7 +5,7 @@
 | `CMSE831_FinalProject.ipynb` | 依課程模板整理的 notebook（Background / Methodology / Results / Discussion / References），所有程式碼都在裡面，已執行並含輸出 | **D2L → Final Project** |
 | `CMSE831_FinalProject_Slides.pdf` | 投影片 PDF（7 頁，用 241.potx 模板） | **D2L → Final Project** |
 | `CMSE831_FinalProject_Slides.pptx` | 可編輯的投影片，講稿在每頁的備忘稿 | 錄影用，不用交 |
-| `Speaker_Script.md` | 英文口語講稿，約 7 分鐘 | 錄影用，不用交 |
+| `Speaker_Script.md` | 英文口語講稿，約 6 分鐘 | 錄影用，不用交 |
 | `make_notebook.py` | 從 `src/` 自動組出 notebook 的腳本 | 不用交 |
 
 ## 繳交前要改的地方
@@ -17,7 +17,7 @@
 ## 繳交清單
 
 - [ ] D2L「Final Project」上傳 `CMSE831_FinalProject.ipynb` 和 `CMSE831_FinalProject_Slides.pdf`
-- [ ] 錄影 ≤ 8 分鐘（評分標準寫 7 分鐘簡報；講稿約 7 分鐘）
+- [ ] 錄影 ≤ 8 分鐘（評分標準寫 7 分鐘簡報；講稿約 6 分鐘）
 - [ ] 上傳影片到 MSU Mediaspace：https://mediaspace.msu.edu/
 - [ ] 在老師的 Google Sheet 找到你的名字那一列（第二欄），貼上影片連結和 1–2 句專題描述（見下）
 - [ ] 看你那一列最後 6 欄指定的 6 位同學的影片，用 Google Form 給回饋（只有老師看得到）
