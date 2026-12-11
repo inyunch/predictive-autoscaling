@@ -72,7 +72,7 @@ def module(name, main_name=None):
 # --------------------------------------------------------------------------- header
 md("""
 # CMSE 831 Final Project
-### &#9989; [Your Name]
+### &#9989; Yun Chen
 #### &#9989; December 2026
 """)
 md("# Predictive Autoscaling with Classical Optimization")

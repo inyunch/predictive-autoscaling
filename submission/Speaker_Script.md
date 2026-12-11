@@ -3,7 +3,7 @@
 CMSE 831 final presentation. 7 slides, about **7 minutes** (≈ 950 words at a calm 135 words/min; the video limit is 8 minutes).
 The same text is in each slide's speaker notes (`CMSE831_FinalProject_Slides.pptx`).
 
-Recording tips: replace `[Your Name]`; keep the slide on screen while you talk about its figure;
+Recording tips: keep the slide on screen while you talk about its figure;
 point at the curve you are describing ("the blue predictive frontier…"); pause briefly between slides.
 
 ---
@@ -11,7 +11,7 @@ point at the curve you are describing ("the blue predictive frontier…"); pause
 ## Slide 1: Title (≈ 0:15)
 
 <!-- script -->
-Hi, I'm [Your Name]. My project is Predictive Autoscaling with Classical Optimization. Using real serverless traffic from Microsoft Azure, I ask whether the methods from this course can build an autoscaler that beats the standard reactive one.
+Hi, I'm Yun Chen. My project is Predictive Autoscaling with Classical Optimization. Using real serverless traffic from Microsoft Azure, I ask whether the methods from this course can build an autoscaler that beats the standard reactive one.
 <!-- /script -->
 
 ## Slide 2: Reactive scaling is always 20 minutes late (≈ 1:05)

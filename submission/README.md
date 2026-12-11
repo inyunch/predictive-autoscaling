@@ -10,11 +10,9 @@
 
 ## 繳交前要改的地方
 
-1. **名字**：把 `[Your Name]` 換成你的名字
-   - 投影片第 1 頁（標題頁）和第 1 頁備忘稿
-   - Notebook 第一格 `### ✅ [Your Name]`
+1. ~~名字~~：已填入 Yun Chen（投影片標題頁、講稿、notebook 第一格）
 2. **生成式 AI 聲明**：Notebook 最後 References 第 7 點。課程規定用了 AI 必須註明，請依你實際使用的情況改寫。
-3. 改完投影片後重新匯出 PDF（PowerPoint：檔案 → 匯出 → PDF）。
+3. 若再改投影片，記得重新匯出 PDF（PowerPoint：檔案 → 匯出 → PDF）。
 
 ## 繳交清單
 
@@ -32,7 +30,7 @@
 
 | 評分項目 | 對應 |
 |---|---|
-| 簡報 7 分鐘、7–8 頁、標題頁含名字與課號 | 7 頁；標題頁有 `[Your Name]` 和 CMSE 831 |
+| 簡報 7 分鐘、7–8 頁、標題頁含名字與課號 | 7 頁；標題頁有 Yun Chen 和 CMSE 831 |
 | 問題、計算方法、答案 | 第 2 頁問題 → 第 3–6 頁方法與結果 → 第 7 頁量化答案 |
 | 圖文並茂、避免大段文字 | 每頁有圖或數字卡片，條列式 |
 | Notebook 四段結構 + 註解程式碼 | Background / Methodology（含全部程式碼）/ Results / Discussion and Conclusion / References |
