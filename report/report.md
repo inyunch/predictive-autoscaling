@@ -1,6 +1,6 @@
 ---
 title: "Predictive Autoscaling with Course Optimization Methods"
-subtitle: "CSME 831 Computational Optimization — Final Project"
+subtitle: "CMSE 831 Computational Optimization — Final Project"
 date: "December 2026"
 ---
 

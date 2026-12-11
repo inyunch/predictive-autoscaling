@@ -7,7 +7,7 @@ GD, GD + Wolfe line search, momentum, Nesterov, nonlinear CG, Newton, BFGS, and 
 KKT/bisection solver for the budget-constrained allocation. SciPy is used only to
 cross-check answers.
 
-*CSME 831 (Computational Optimization) final project, Michigan State University.*
+*CMSE 831 (Computational Optimization) final project, Michigan State University.*
 Full write-up: [`report/report.md`](report/report.md) · slides: [`report/slides.md`](report/slides.md)
 
 ## Key results
