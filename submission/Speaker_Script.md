@@ -42,35 +42,33 @@ On the right you can see how it does. For the periodic app, the forecast is with
 ## Slide 4: RQ1, optimizers (≈ 1:05)
 
 <!-- script -->
-OK, question one. I wrote seven optimizers from scratch in NumPy: gradient descent with a fixed step, gradient descent with a Wolfe line search, momentum, Nesterov, nonlinear conjugate gradient, Newton, and BFGS.
+OK, question one: which optimizer fits the model fastest? I wrote seven of them myself, from simple gradient descent up to Newton's method.
 
-Newton is the clear winner. Just 2 to 9 iterations on every app, about a millisecond. That steep orange line dropping straight down is quadratic convergence. BFGS and conjugate gradient take tens of iterations, and the rest take hundreds or even thousands. And for the first-order methods, the iteration count follows the condition number, with correlations of 0.91 to 0.99.
+Newton wins easily. It finishes in under 10 steps, in about a millisecond. That's the orange line that drops straight down. The simpler methods need hundreds or even thousands of steps, and the harder the problem, the more steps they need.
 
-The most interesting part was a surprise. The textbook step size, one over the largest Hessian eigenvalue at the starting point, actually blew up on two of the ten apps. Why? On bursty apps, the curvature near the solution is 3 to 5 times bigger than at the start. That's the "not L-smooth" problem from before. Every method with a line search was fine.
+One surprise: the textbook step size for gradient descent actually blew up on two apps. The reason is that the problem gets steeper as you get closer to the answer, so a step that looked safe at the start becomes too big. Methods that pick their step size automatically never had this problem.
 <!-- /script -->
 
 ## Slide 5: RQ2, budgeted allocation with KKT (≈ 1:05)
 
 <!-- script -->
-Question two is a constrained problem. I have a forecast for every 10 minutes and a fixed budget, and I want to place servers so that as few requests as possible go unserved.
+Question two: if I have a fixed budget, how should I spread servers across the day?
 
-The objective is convex and the constraints are linear, so the KKT conditions tell us everything. And the stationarity condition has a really nice meaning: at the optimum, one extra dollar should buy the same reduction in overload no matter which time slot you spend it in. If it didn't, you'd just move the money.
+The math, using the KKT conditions, gives a really simple answer: give every time slot the same safety margin. In other words, the forecast plus the same extra cushion everywhere. So instead of choosing 144 numbers, I only need to find one, and a quick search does that. It gives the same answer as SciPy, just 10 to 300 times faster.
 
-With a Gaussian forecast, that turns into a simple rule: give every time slot the mean plus z standard deviations, with the same z everywhere. So a problem with 144 variables becomes a problem with one number, lambda, and I find it with bisection. It matches SciPy's answer and runs 10 to 300 times faster.
-
-In the plot, the green line follows the daily demand curve. The flat orange line spends the same money, but it ends up with 20 to 70 times more expected overload.
+In the plot, the green line follows the daily demand. The flat orange line costs the same, but it runs out of capacity 20 to 70 times more.
 <!-- /script -->
 
 ## Slide 6: RQ3, predictive vs reactive (≈ 1:15)
 
 <!-- script -->
-Now the big question: does it actually work? I replayed the four test days. Both policies decide 20 minutes ahead. Reactive scales on the last load it saw, and predictive uses the rule from the last slide. I tried a range of settings for each, which gives these cost-versus-overload curves. Lower left is better.
+Question three: does predictive actually beat reactive on real traffic? I replayed the last four days and compared cost against requests missed. Lower left is better.
 
-For the periodic apps, the blue predictive curve is clearly below the orange reactive one. At the same overload it's about 20 percent cheaper, and that held for every server size I tried.
+For apps with a daily pattern, predictive, the blue line, wins. It's about 20 percent cheaper for the same service.
 
-For the bursty apps, honestly, there's no reliable win. On two apps, both policies miss most requests, because the bursts are over before a new server can start. On two others, traffic dropped during the test days, and predictive cost 38 to 88 percent more, because the model still expected the old level.
+For bursty apps, it doesn't really win. Some bursts are over before a new server can even start, and when traffic suddenly changed, predictive kept planning for the old level and cost more.
 
-A simple fix is to take the maximum of predictive and reactive, which is actually what AWS does. That limits the loss to 4 to 11 percent.
+The easy fix is to use whichever plan asks for more servers, predictive or reactive. That's what AWS does, and it keeps the loss small.
 <!-- /script -->
 
 ## Slide 7: Answers and lessons (≈ 0:55)
