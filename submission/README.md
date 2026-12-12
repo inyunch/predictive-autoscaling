@@ -11,7 +11,7 @@
 ## 繳交前要改的地方
 
 1. ~~名字~~：已填入 Yun Chen（投影片標題頁、講稿、notebook 第一格）
-2. **生成式 AI 聲明**：Notebook 最後 References 第 7 點。課程規定用了 AI 必須註明，請依你實際使用的情況改寫。
+2. ~~生成式 AI 聲明~~：已寫入 notebook References 第 7 點，交之前請讀一遍確認符合你的實際情況。
 3. 若再改投影片，記得重新匯出 PDF（PowerPoint：檔案 → 匯出 → PDF）。
 
 ## 繳交清單

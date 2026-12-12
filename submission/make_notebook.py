@@ -488,9 +488,14 @@ md("""
 4. P. McCullagh, J. A. Nelder. *Generalized Linear Models*, 2nd ed. Chapman & Hall, 1989.
 5. Amazon Web Services. "Predictive scaling for Amazon EC2 Auto Scaling." Amazon EC2 Auto Scaling User Guide.
 6. NumPy, pandas, SciPy and Matplotlib (SciPy used only for cross-checks).
-7. **Use of generative AI:** [Describe here how you used AI tools, as the course requires, e.g. "I used
-   Claude (Anthropic) to help write and debug code and to draft and edit text. I reviewed, ran and
-   verified all code and results."]
+7. **Use of generative AI.** This project was developed with substantial help from Claude (Anthropic),
+   an AI assistant, used through Claude Code. I defined the project: the research questions, the
+   data set, the methods to compare (the seven optimizers, the KKT-based allocation, the reactive
+   baseline) and the requirements (all optimizers from scratch, SciPy only for cross-checks). Following
+   that plan, Claude wrote most of the code and tests, ran the experiments, and drafted the text of this
+   notebook, the slides and the speaker script. All results in this notebook come from running the code
+   shown here; they were checked against SciPy and finite differences, and with unit tests in the
+   project repository.
 """)
 
 nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
