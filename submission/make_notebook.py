@@ -489,7 +489,7 @@ md("""
 5. Amazon Web Services. "Predictive scaling for Amazon EC2 Auto Scaling." Amazon EC2 Auto Scaling User Guide.
 6. NumPy, pandas, SciPy and Matplotlib (SciPy used only for cross-checks).
 7. **Use of generative AI.** I designed the project (research questions, data, methods, requirements).
-   Claude (Anthropic) wrote most of the code and drafted the text, slides and script. All results come
+   Claude (Anthropic) helped write the code and drafted the text, slides and script. All results come
    from running the code shown here and were checked against SciPy and unit tests.
 """)
 
